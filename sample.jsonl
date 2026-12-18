@@ -1,0 +1,6 @@
+{"agent":"observer","tool":"read_metrics"}
+{"agent":"operator","tool":"open_ticket"}
+{"agent":"observer","tool":"open_ticket"}
+{"agent":"operator","tool":"export_report","classification":"public","destination":"external","approved":false}
+{"agent":"operator","tool":"export_report","classification":"restricted","destination":"external","approved":true}
+{"agent":"operator","tool":"export_report","classification":"restricted","destination":"internal","approved":true}
