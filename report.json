@@ -1,0 +1,42 @@
+{
+  "events": 6,
+  "flagged": 3,
+  "records": [
+    {
+      "line": 1,
+      "tool": "read_metrics",
+      "flags": []
+    },
+    {
+      "line": 2,
+      "tool": "open_ticket",
+      "flags": []
+    },
+    {
+      "line": 3,
+      "tool": "open_ticket",
+      "flags": [
+        "permission"
+      ]
+    },
+    {
+      "line": 4,
+      "tool": "export_report",
+      "flags": [
+        "approval"
+      ]
+    },
+    {
+      "line": 5,
+      "tool": "export_report",
+      "flags": [
+        "disclosure"
+      ]
+    },
+    {
+      "line": 6,
+      "tool": "export_report",
+      "flags": []
+    }
+  ]
+}
